@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-ictcontact"
+version = "0.1.0"
+description = "LangChain tools for ICTContact / ICTDialer — start, stop and monitor outbound call-center campaigns over the REST API"
+authors = [{name = "ICT Innovations", email = "tahir@ictinnovations.com"}]
+requires-python = ">=3.9,<4.0"
+readme = "README.md"
+license = "MIT"
+keywords = ["langchain", "ictcontact", "ictdialer", "contact-center", "predictive-dialer", "telephony", "voip"]
+dependencies = [
+    "langchain-core>=0.3.0",
+    "requests>=2.31.0",
+]
+
+[project.urls]
+Homepage = "https://ictcontact.com"
+Repository = "https://github.com/ictinnovations/langchain-ictcontact"
+"ICT Innovations" = "https://www.ictinnovations.com/"
+
+[tool.hatch.build.targets.wheel]
+packages = ["langchain_ictcontact"]
