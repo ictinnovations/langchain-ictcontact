@@ -1,5 +1,7 @@
 # langchain-ictcontact
 
+**Developed by [ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=langchain-ictcontact)** · [All our open source projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=langchain-ictcontact)
+
 LangChain tools for driving [ICTContact](https://ictcontact.com) — a multi-tenant contact
 center and predictive dialer — and its hosted edition [ICTDialer.com](https://ictdialer.com).
 They run the same framework, so this package drives either one. Let an agent start, stop and
